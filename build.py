@@ -27,7 +27,7 @@ ROOT = Path(__file__).parent
 SRC = ROOT / 'src' / 'pages'
 IMG = ROOT / 'assets' / 'img'
 SITE = 'OPLG International'
-VERSION = '1'
+VERSION = '2'
 
 try:
     from PIL import Image
@@ -103,7 +103,7 @@ def layout(meta, body):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/instrument-serif-normal-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/montserrat-normal-400-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hanken-grotesk-normal-300-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/main.css?v={VERSION}">
 <script>document.documentElement.classList.add('js')</script>
